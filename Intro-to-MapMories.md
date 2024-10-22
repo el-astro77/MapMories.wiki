@@ -39,8 +39,7 @@ To provide a Visual Travel Experience by creating an interactive travel journal,
 - Develop a visually engaging, user-friendly interface for browsing and interacting with the travel map
 - Enable seamless navigation across the world map with clickable photo markers
 - Create an integrated photo gallery/slideshow for users to relive memories associated with each destination
-
-- Here upon clicking the card, the Facebook post image from which the location, description data is obtained will be displayed
+- Below is an example UI design of our dashboard, where upon clicking the card, the Facebook post image from which the location, description data is obtained will be displayed
 
 ![image](https://github.com/user-attachments/assets/d123283c-c009-4016-8b67-0e57af9e09b0)
 
