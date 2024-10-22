@@ -69,6 +69,9 @@ To provide a Visual Travel Experience by creating an interactive travel journal,
 ### Analytics
 - Google Analytics for tracking user interactions and app usage
 
+![image](https://github.com/user-attachments/assets/d123283c-c009-4016-8b67-0e57af9e09b0)
+
+
 ## Conclusion
 
 **MapMories** has the potential to revolutionize how people track, share, and relive their travel experiences. By combining advanced technology with a user-friendly and visually appealing interface, the app not only enriches users' memories but also inspires future travel adventures. It adds value beyond being just a memory-tracking tool, making it an engaging product for travelers worldwide.
