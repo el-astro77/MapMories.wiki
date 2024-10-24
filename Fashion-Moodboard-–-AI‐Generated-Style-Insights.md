@@ -1,6 +1,3 @@
-# Fashion Moodboard – AI-Generated Style Insights
-
-
 ## Introduction
 
 This project aims to develop a web application that uses artificial intelligence (AI) to analyze users' fashion preferences based on photos they upload, particularly from Facebook. The app will use Google Cloud Vision API to detect clothing, accessories, color schemes, and emotional states from users' photos, creating a personalized fashion moodboard that reflects their style and mood. Additionally, the app will provide AI-powered fashion recommendations based on past choices and detected emotions.
