@@ -65,6 +65,12 @@ To monitor and track user interaction with the app, Google Analytics will be int
 - An integrated shopping experience where users can shop for similar fashion items based on their moodboard.
 - Insightful user data through Google Analytics to continuously improve the app's performance and user experience.
 
+![image](https://github.com/user-attachments/assets/4114f724-e669-4c6a-9aec-63427ddc016e)
+
+![image](https://github.com/user-attachments/assets/b44ffdf9-1fcb-47e7-acf3-529b46e41f56)
+
+![image](https://github.com/user-attachments/assets/e860834b-53f3-454c-aff4-dbaa04f6b80a)
+
 
 ## Potential Challenges
 - Ensuring high accuracy in detecting emotions and fashion elements using the Google Cloud Vision API.
